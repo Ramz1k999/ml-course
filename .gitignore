@@ -5,3 +5,6 @@ __pycache__/
 .ipynb_checkpoints/
 *.csv
 .git_broken_backup/
+HW8/data.zip
+HW8/data
+HW8/.venv
